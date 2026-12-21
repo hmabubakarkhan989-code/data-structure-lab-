@@ -1,0 +1,9 @@
+1001|Ayesha Khan|Artificial Intelligence|3|3.82
+1002|Muhammad Ali|Computer Science|4|3.54
+1003|Sara Ahmed|Software Engineering|2|3.91
+1004|Hamza Malik|Artificial Intelligence|5|3.26
+1005|Zainab Noor|Data Science|3|3.73
+1006|Usman Raza|Computer Science|6|3.41
+1007|Hira Fatima|Cyber Security|2|3.88
+1008|Bilal Ahmed|Software Engineering|4|3.62
+111|hafiz muhammad abubakar|creative technologies|3|2.90
